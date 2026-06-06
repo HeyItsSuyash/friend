@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"components\\\\ui\\\\DrawingCanvas.tsx -> roughjs\":{\"id\":\"components\\\\ui\\\\DrawingCanvas.tsx -> roughjs\",\"files\":[\"static/chunks/_app-pages-browser_node_modules_roughjs_bundled_rough_esm_js.js\"]}}"

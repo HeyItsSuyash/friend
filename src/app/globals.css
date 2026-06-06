@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background-color: #000000;
+  color: #d6d1c4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* No traditional scrolling */
+  background-color: #000000;
+  color: #d6d1c4;
+}
+
+*:focus {
+  outline: none !important;
+}
+
+::selection {
+  background: #151515;
+  color: #8e887d;
+}
+
+/* Subconsciously Restrained Screen Flicker */
+@keyframes flicker {
+  0%, 100% { opacity: 0.01; }
+  10% { opacity: 0.012; }
+  15% { opacity: 0.007; }
+  25% { opacity: 0.015; }
+  30% { opacity: 0.009; }
+  45% { opacity: 0.013; }
+  50% { opacity: 0.022; }
+  51% { opacity: 0.006; }
+  53% { opacity: 0.014; }
+  54% { opacity: 0.008; }
+  55% { opacity: 0.018; }
+  68% { opacity: 0.011; }
+  72% { opacity: 0.004; }
+  75% { opacity: 0.016; }
+  90% { opacity: 0.012; }
+}
+
+.animate-flicker {
+  animation: flicker 15s infinite;
+}
